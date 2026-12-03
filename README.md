@@ -13,7 +13,7 @@ Character sprites for an untitled **2.5D top-down fantasy action RPG** demo buil
 | ![Sword heavy](gifs%20samples/sword%20heavy.gif) | ![Bow heavy](gifs%20samples/bow%20heavy.gif) |
 | Heavy | Heavy |
 
-### Magic (weapon enchants)
+### Magic
 
 | Fire | Ice | Wind |
 |:---:|:---:|:---:|

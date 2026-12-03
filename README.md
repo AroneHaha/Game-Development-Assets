@@ -15,6 +15,8 @@ Character sprites for an untitled **2.5D top-down fantasy action RPG** demo buil
 
 ### Magic
 
+> **Prototype:** these are base versions only. The effects are still placeholders and will be improved.
+
 | Fire | Ice | Wind |
 |:---:|:---:|:---:|
 | ![Fire](gifs%20samples/fire%20sample.gif) | ![Ice](gifs%20samples/ice%20sample.gif) | ![Wind](gifs%20samples/wind%20sample.gif) |

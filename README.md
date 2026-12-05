@@ -31,6 +31,12 @@ Character sprites for an untitled **2.5D top-down fantasy action RPG** demo buil
 | [`mentor-sprite/`](mentor-sprite/) | One-armed scarred mercenary mentor | idle, walk, run |
 | [`father-sprite/`](father-sprite/) | MC's father | idle |
 | [`mother-sprite/`](mother-sprite/) | MC's mother | idle |
+| [`teammate-a-sprite/`](teammate-a-sprite/) | Guild teammate A, frontline vanguard | idle, stretch idle, walk, run |
+| [`teammate-b-sprite/`](teammate-b-sprite/) | Guild teammate B, methodical defender | idle, observe idle, walk, run |
+| [`teammate-c-sprite/`](teammate-c-sprite/) | Guild teammate C, crossbowman | idle, scan idle, walk, run |
+| [`villain-sprite/`](villain-sprite/) | Red-Eyed Villain, main villain | idle, conjure idle, walk |
+| [`lieutenant-boss-sprite/`](lieutenant-boss-sprite/) | Lieutenant Boss, base form (Act 3 finale) | idle, coil idle, walk, run |
+| [`lieutenant-boss-morphed-sprite/`](lieutenant-boss-morphed-sprite/) | Lieutenant Boss, morphed weapon arm | idle, aim idle, walk, run |
 | [`gifs samples/`](gifs%20samples/) | Preview GIFs of the attacks above | |
 
 Each character folder has its own `README.md` with the exact sheet layout, frame counts and timings. Every folder follows the same structure:

@@ -15,6 +15,9 @@ All sheets and strips were re-rendered from the updated model (same rig, camera,
 - `attacks/<category>/<pattern>_sheet.png` and `attacks/<category>/strips/<pattern>_<dir>.png`: the 15 weapon and magic attacks, **256x256 cells** (see Weapon and magic attacks).
 - `source/mc_attacks.py` (also inside the .blend): poses, weapon placement and render script for those attacks.
 - `source/mc_attack_pixelize.py` and `source/mc_fx.py`: pixel pass and the baked effects for those attacks.
+- `title/mc_title_idle.gif`: title-screen breathing idle made from the 2D key art (`source/title_art.webp`). 648x666, transparent, framed like the art (bottom cut on the frame edge), 140 frames at 20 fps (7 s loop).
+- `title/mc_title_idle_sheet.png`: the same 140 frames as a sprite sheet with full alpha (soft edges, true colour). 9072x6660, **648x666 cells, 14 columns x 10 rows**, read left to right, top to bottom, play at **20 fps**, looping. In Godot: AnimatedSprite2D, SpriteFrames, "Add frames from sprite sheet", Horizontal 14, Vertical 10, select all, FPS 20.
+- Rebuild both with `python source/mc_title_idle.py` (pass `1` for full 1296x1333 cells, saved as `mc_title_idle_1x.gif` / `_1x_sheet.png`; that sheet is 18144 px wide, past Godot's 16384 limit).
 
 To re-render all animations in 8 directions, then pixelize:
 
